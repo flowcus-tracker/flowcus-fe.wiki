@@ -33,4 +33,4 @@ Examples:
 When you create a branch it is like having a personal opinion.
 Once you create a Pull Request you are asking to be judged and accepted.
 
-When creating a Pull Request please give some context about the branch. What are the changes meant to do? If the changes are related to an issue please mention/reference the issue number `#IssueNumber`.
+When creating a Pull Request please give some context about the branch. What are the changes meant to do? If the changes are related to an issue please reference the issue by including `#IssueNumber` in description.
