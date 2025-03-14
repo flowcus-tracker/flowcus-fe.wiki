@@ -1,7 +1,7 @@
 Welcome to the flowcus-fe wiki!
 
 # Guidelines
-Please follow these for a better experience.
+Please follow for better experience.
 
 
 ## Changes
