@@ -28,7 +28,7 @@ Examples:
 - `yd_2_20250314_bugfix`
 
 
-## New Branch vs New PR
+## New Branch vs New Pull Request
 
 When you create a branch it is like having a personal opinion.
 Once you create a Pull Request you are asking to be judged and accepted.
