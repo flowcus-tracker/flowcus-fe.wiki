@@ -1,6 +1,7 @@
 Welcome to the flowcus-fe wiki!
 
 # Guidelines
+Please follow these for a better experience.
 
 
 ## Changes
@@ -8,12 +9,12 @@ Welcome to the flowcus-fe wiki!
 Pushing changes directly to main branch is disabled.
 
 You will have to:
-1. Create new branch coming from `main` (see guidelines for branch naming)
+1. Create new branch coming from `main` (see [Branch Naming](https://github.com/flowcus-tracker/flowcus-fe/wiki#branch-naming))
 2. Work in that branch
 3. When you are done with the changes, create a new merge request AKA pull request (main branch <-- your branch) referencing the corresponding issue by the issue number in the description. For example, `Changes for #2`. Provide additional context in case the whole issue/task wasn't resolved in the changes.
 
 
-## Branch naming
+## Branch Naming
 
 `initials_issuenumber_yyyymmdd_name`
 - Initials -> Waheedullah Khan -> `wk`
